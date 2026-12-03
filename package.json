@@ -9,10 +9,11 @@
 		"bootstrap": "cdk bootstrap --express",
 		"diff": "cdk diff",
 		"destroy": "cdk destroy --express",
-		"format": "oxfmt",
-		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix",
-		"curl": "curl \"$(jq .CdkBun2Stack.fnUrl outputs.json -r)\""
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
+		"check": "bun fmt && bun check --no-script",
+		"curl": "curl \"$(jq .CdkBun2Stack.fnUrl outputs.json -r)\"",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"aws-cdk-lib": "^2.278.0",
